@@ -1,0 +1,22 @@
+======================================
+System Information Report
+Author: Sambhav Chauhan
+Roll Number: 2601060237
+Date: Tue Dec  1 08:04:50 UTC 2026
+======================================
+
+CPU INFORMATION
+CPU(s):                                  8
+Model name:                              AMD Ryzen 5 40 with Radeon Graphics
+
+MEMORY INFORMATION
+Total Memory: 7.4Gi
+Used Memory: 535Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.2  24552 15592 ?        Ss   07:41   0:01 /sbin/init
+root           7  0.0  0.0   4416  2776 hvc0     Sl+  07:41   0:01 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          94  0.0  0.1  34768 12028 ?        Ss   07:41   0:00 /usr/lib/systemd/systemd-udevd
+
+Report generated successfully.
